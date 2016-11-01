@@ -1,6 +1,6 @@
 ## 作品について
 ### Idea
-- 流行りのFin tech :thumsup:
+- 流行りのFin tech :+1:
 - 株価予測をより一般の人に、という着眼点が素晴らしい〜！！ :+1:
 
 ### Technnology
